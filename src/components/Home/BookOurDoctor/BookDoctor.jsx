@@ -164,7 +164,7 @@ const BookDoctor = () => {
 								slidesPerView={1}
 								modules={[Navigation, Autoplay]}
 								navigation
-								loop={doctors?.length > 3}
+								loop={doctors?.length >= 6}
 								autoplay={{ delay: 5000, disableOnInteraction: false }}
 								breakpoints={{
 									576: { slidesPerView: 2 },

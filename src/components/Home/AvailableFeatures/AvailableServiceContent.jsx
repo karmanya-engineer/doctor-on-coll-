@@ -25,7 +25,7 @@ const AvailableServiceContent = () => {
 				spaceBetween={16}
 				slidesPerView={2}
 				modules={[Navigation, Autoplay]}
-				loop
+				loop={availableServiceArray.length > 5}
 				autoplay={{ delay: 3000, disableOnInteraction: false }}
 				navigation
 				breakpoints={{

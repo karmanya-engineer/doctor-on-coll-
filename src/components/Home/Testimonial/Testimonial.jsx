@@ -91,7 +91,7 @@ const Testimonial = () => {
 						slidesPerView={1}
 						modules={[Navigation, Autoplay]}
 						navigation
-						loop={data?.length > 1}
+						loop={data?.length >= 4}
 						autoplay={{ delay: 2500, disableOnInteraction: false }}
 						breakpoints={{
 							768: { slidesPerView: 2 },
